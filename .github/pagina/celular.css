@@ -14,4 +14,6 @@
   .popup-content table { width: 100%; margin: 10px 0; }
   .item table input[type=range] { width: 90px; }
   .item table :is(td, th) { padding: 4px 2px; font-size: 13px; }
+  .item input[type=range] { max-width: 92px; }
+  .range-container input[type=range], #frequency-slider1, #frequency-slider2 { max-width: none; }
 }
