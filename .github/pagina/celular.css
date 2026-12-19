@@ -1,0 +1,17 @@
+/* Ajustes de la página publicada. Los estilos originales están en ConagonWeb/Styles. */
+.creditos { margin: 24px auto; padding: 0 16px; max-width: 60rem; text-align: center; font: 16px/1.5 Arial, sans-serif; }
+.keyboard { max-width: 100%; overflow-x: auto; white-space: nowrap; }
+@media (max-width: 1240px) {
+  .grid-container { grid-template-columns: repeat(auto-fit, minmax(min(100%, 370px), 1fr)); }
+  .item { min-width: 0; }
+  .item-span-3 { grid-column: 1 / -1; }
+  .range-group { flex-wrap: wrap; justify-content: center; }
+}
+@media (max-width: 768px) {
+  body { margin: 0; }
+  .item table { width: 100%; margin: 10px 0; }
+  .popup-content { box-sizing: border-box; width: 94%; max-height: 90vh; padding: 12px; }
+  .popup-content table { width: 100%; margin: 10px 0; }
+  .item table input[type=range] { width: 90px; }
+  .item table :is(td, th) { padding: 4px 2px; font-size: 13px; }
+}

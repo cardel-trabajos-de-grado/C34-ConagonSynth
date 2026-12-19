@@ -16,3 +16,6 @@ copiar ModuloOsciladoresSintesisFm.html sintesis-fm.html
 copiar ModuloFiltroADSR.html envolvente.html
 copiar ModuloFiltros.html filtros.html
 copiar ModuloDelayEfecto.html delay.html
+cp .github/pagina/celular.css "$sitio/celular.css"
+creditos='<p class="creditos">Trabajo de grado de Juan Camilo Aragón García y Juan David Rincón Cuadros, Universidad del Valle, sede Tuluá, 2023. Dirigido por Carlos Andrés Delgado Saavedra. <a href="modulos/">Módulos para aprender</a> · <a href="https://cardel.github.io/proyectos.html">Otros trabajos dirigidos</a></p>'
+sed -i -e 's|</head>|<link rel="icon" href="Images/sintetizador.png"><link rel="stylesheet" href="celular.css"></head>|' -e "s|</body>|$creditos</body>|" "$sitio/index.html"
