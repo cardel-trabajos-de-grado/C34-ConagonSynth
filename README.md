@@ -11,6 +11,7 @@ Sintetizador de audio que corre en el navegador, acompañado de siete Objetos Vi
 | Año | 2023 |
 | Repositorios del trabajo | [C34-ConagonSynth](https://github.com/cardel-trabajos-de-grado/C34-ConagonSynth) (sintetizador, OVA y documentación) y [C34-ModulosConagon](https://github.com/cardel-trabajos-de-grado/C34-ModulosConagon) (versiones de trabajo de los módulos interactivos) |
 | Repositorio original | [algorritmo/ConagonSynth](https://github.com/algorritmo/ConagonSynth) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C34-ConagonSynth/ |
 
 ## De qué trata
 
